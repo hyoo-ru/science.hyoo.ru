@@ -1,6 +1,6 @@
 {
   "name": "hyoo_science_app",
-  "version": "0.0.20261221162846",
+  "version": "0.0.20261222144405",
   "exports": {
     "node": {
       "import": "./node.mjs",
